@@ -201,7 +201,7 @@ Pull requests welcome. For major changes, please open an issue first.
 
 **Ali Al-Maamari** — Abu Dhabi, UAE
 
-- LinkedIn: [linkedin.com/in/alial-maamari-2558ba90](https://linkedin.com/in/alial-maamari-2558ba90)
+- LinkedIn: [linkedin.com/in/alial-maamari-2558ba90](https://www.linkedin.com/in/ali-al-maamari-2558ba90/)
 - Email: ali.almaamari@gmx.com
 
 ---
